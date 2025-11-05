@@ -1,0 +1,102 @@
+.login-backgroud {
+  height: 100vh;
+  background: linear-gradient(135deg,
+      rgb(200, 104, 219) 0%,
+      rgb(69, 253, 45) 100%);
+
+  .login-container {
+    width        : 350px;
+    border-radius: 10px;
+    background   : white;
+    position     : absolute;
+    top          : 0;
+    left         : 0;
+    right        : 0;
+    bottom       : 0;
+    margin       : auto;
+    height       : 450px;
+
+    .login-content {
+      padding: 10px;
+
+      .text-login {
+        font-weight: 600;
+        text-align : center;
+        font-size  : 24px;
+        padding-top: 10px;
+      }
+
+      .login-input {
+        margin: 7px 0;
+
+        .custom-input-password {
+          .form-control {
+            position: relative;
+          }
+
+          .far {
+            position: absolute;
+            right   : 22px;
+            top     : 39px;
+            cursor  : pointer;
+          }
+        }
+      }
+
+      .btn-login button {
+        margin-top   : 20px;
+        border       : none;
+        width        : 50%;
+        height       : 100%;
+        border-radius: 30px;
+        background   : linear-gradient(135deg,
+            rgb(200, 104, 219) 0%,
+            rgb(69, 253, 45) 100%);
+        margin-left: 90px;
+        color      : white;
+        font-weight: 600;
+        font-size  : 18px;
+        transition : 0.2s;
+      }
+
+      .btn-login:hover {
+
+        opacity: 0.5;
+      }
+
+      .forgot-password {
+        font-size : 12px;
+        display   : inline-block;
+        margin-top: 40px;
+      }
+
+      .social-login {
+        margin-top     : 10px;
+        display        : flex;
+        gap            : 32px;
+        justify-content: center;
+        align-items    : center;
+
+        i {
+          font-size: 32px;
+        }
+
+        .google {
+          border-radius  : 50%;
+          color          : white;
+          background     : #dd1111;
+          height         : 50px;
+          width          : 50px;
+          display        : flex;
+          align-items    : center;
+          justify-content: center;
+        }
+
+        .facebook {
+          color    : rgb(26, 13, 171);
+          font-size: 40px;
+        }
+      }
+    }
+  }
+}
